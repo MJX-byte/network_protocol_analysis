@@ -19,8 +19,8 @@
 4. 追踪TCP流，完整还原一次HTTP会话的数据传输过程
 5. 分别提取客户端请求报文与服务端响应报文进行对比分析
 ### 抓包截图
-
-（把你当时的截图插入这里）
+<img width="2654" height="1256" alt="image" src="https://github.com/user-attachments/assets/dd662b84-9794-47d7-ba30-20a6c8aac33d" />
+<img width="2870" height="1668" alt="image" src="https://github.com/user-attachments/assets/9b0c3d8a-c3ac-4aeb-9263-2fe643970e4f" />
 ### 分析结论
 - HTTP请求报文包含请求行、请求头、请求体三部分，
   GET请求无请求体
@@ -46,8 +46,8 @@
 5. 使用追踪流功能还原完整FTP会话，对比控制连接
    与数据连接的数据包内容差异
 ### 抓包截图
-
-
+<img width="1915" height="1939" alt="image" src="https://github.com/user-attachments/assets/033088c3-1098-41b7-a2fe-add05ea85927" />
+<img width="2752" height="1724" alt="image" src="https://github.com/user-attachments/assets/f3f5cdb2-95b1-4c0b-b113-9c875ca8bf5d" />
 ### 分析结论
 - FTP使用双连接机制：控制连接（端口21）负责
   传输命令与响应，数据连接（端口20）负责实际

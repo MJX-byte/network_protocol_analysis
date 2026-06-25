@@ -21,6 +21,7 @@
 ### 抓包截图
 <img width="2654" height="1256" alt="image" src="https://github.com/user-attachments/assets/dd662b84-9794-47d7-ba30-20a6c8aac33d" />
 <img width="2870" height="1668" alt="image" src="https://github.com/user-attachments/assets/9b0c3d8a-c3ac-4aeb-9263-2fe643970e4f" />
+
 ### 分析结论
 - HTTP请求报文包含请求行、请求头、请求体三部分，
   GET请求无请求体
@@ -30,12 +31,14 @@
   的请求与响应逻辑，两者分工明确
   
 ## 实验二：FTP协议分析
+
 ### 实验目的
 通过Wireshark抓取FTP文件传输过程中的数据包，
 结合FileZilla客户端，分析FTP控制连接与数据连接
 的建立过程，理解FTP协议与TCP协议在文件传输中
 的协作机制，对比FTP与HTTP协议在设计思路上的
 差异。
+
 ### 操作步骤
 1. 启动Wireshark开始抓包，使用过滤器 `ftp` 
    筛选FTP相关数据包
@@ -46,9 +49,11 @@
    `ftp-data` 捕获数据连接（端口20）的传输过程
 5. 使用追踪流功能还原完整FTP会话，对比控制连接
    与数据连接的数据包内容差异
+
 ### 抓包截图
 <img width="1915" height="1939" alt="image" src="https://github.com/user-attachments/assets/033088c3-1098-41b7-a2fe-add05ea85927" />
 <img width="2752" height="1724" alt="image" src="https://github.com/user-attachments/assets/f3f5cdb2-95b1-4c0b-b113-9c875ca8bf5d" />
+
 ### 分析结论
 - FTP使用双连接机制：控制连接（端口21）负责
   传输命令与响应，数据连接（端口20）负责实际
@@ -58,6 +63,7 @@
   使用SFTP替代
 - 与HTTP单连接模式不同，FTP的双连接设计使命令
   与数据互不干扰，但也增加了连接管理的复杂度
+
 ## 总结
 实验通过Wireshark对HTTP与FTP两种应用层
 协议进行了完整的抓包分析，主要收获如下：
